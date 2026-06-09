@@ -1,0 +1,17 @@
+name,license_number,license_type,license_status,original_license_date,city,state,brokerage,prior_license_type,active_seeker
+Jasmine Cole,SL3412345,Broker,Active,2015-04-10,Tampa,FL,Coldwell Banker,Sales Associate,yes
+Miguel Santana,SL3423456,Broker Associate,Active,2017-09-22,Orlando,FL,Keller Williams,Sales Associate,no
+Tina Brockman,SL3434567,Sales Associate,Active,2019-03-15,St Petersburg,FL,RE/MAX,,no
+Andre Gibson,SL3445678,Broker,Active,2012-06-30,Miami,FL,Compass,Sales Associate,no
+Kelly Yamamoto,SL3456789,Sales Associate,Active,2021-01-05,Jacksonville,FL,Century 21,,yes
+Damon Frazier,SL3467890,Sales Associate,Active,2022-10-12,Fort Lauderdale,FL,eXp Realty,,no
+Renata Silva,SL3478901,Broker Associate,Active,2016-02-18,Sarasota,FL,Michael Saunders & Co,Sales Associate,yes
+Chris Dunlap,SL3489012,Sales Associate,Inactive,2018-07-07,Naples,FL,,,no
+Monica Pearson,SL3490123,Broker,Active,2010-05-25,Boca Raton,FL,Douglas Elliman,Broker Associate,no
+Felix Arroyo,SL3401234,Sales Associate,Active,2020-08-19,West Palm Beach,FL,Berkshire Hathaway HomeServices,,yes
+Shannon O'Leary,SL3512345,Broker Associate,Active,2014-11-03,Clearwater,FL,Charles Rutenberg Realty,Sales Associate,no
+Devin Marsh,SL3523456,Sales Associate,Active,2023-05-22,Orlando,FL,LPT Realty,,no
+Paula Quintero,SL3534567,Broker,Active,2013-08-14,Tampa,FL,Smith & Associates,Sales Associate,no
+Eric Vandersloot,SL3545678,Sales Associate,Active,2017-04-09,Brandon,FL,Florida Executive Realty,,no
+Nia Thompson,SL3556789,Broker Associate,Active,2019-10-28,Wesley Chapel,FL,Realty One Group,Sales Associate,yes
+Walter Briggs,SL3567890,Sales Associate,Suspended,2016-12-05,Lakeland,FL,Watson Realty,,no

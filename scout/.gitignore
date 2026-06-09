@@ -1,0 +1,15 @@
+# deps / build
+node_modules/
+.next/
+out/
+
+# embedded database (PGlite data dir — never commit candidate data)
+.pglite/
+
+# env + logs
+.env*
+*.log
+
+# misc
+.DS_Store
+*.tsbuildinfo

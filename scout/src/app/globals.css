@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Scout design tokens — clean light "refined utilitarian".
+   Canvas/ink neutrals · blue primary · green Pursue · score tier scale. */
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-ink: #181b21;
+  --color-ink-muted: #5b6472;
+  --color-ink-faint: #8a93a3;
+  --color-line: #e5e8ee;
+  --color-line-strong: #d3d9e2;
+
+  --color-primary: #2563eb;
+  --color-primary-deep: #1d4ed8;
+  --color-primary-soft: #eef3fe;
+
+  --color-pursue: #16a34a;
+  --color-pursue-deep: #15803d;
+  --color-pursue-soft: #eafaf0;
+
+  --color-danger: #dc2626;
+  --color-danger-deep: #b91c1c;
+  --color-danger-soft: #fdf1f1;
+
+  --color-score-green: #16a34a;
+  --color-score-blue: #2563eb;
+  --color-score-amber: #d97706;
+  --color-score-gray: #6b7280;
+  --color-score-green-soft: #e7f6ed;
+  --color-score-blue-soft: #eaf1fd;
+  --color-score-amber-soft: #fbf1e1;
+  --color-score-gray-soft: #eff1f4;
+}
+
+::selection {
+  background: var(--color-primary-soft);
+}
